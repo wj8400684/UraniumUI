@@ -8,7 +8,7 @@
     <UseMaui>true</UseMaui>
     <SingleProject>true</SingleProject>
     <IsPackable>false</IsPackable>
-    <MauiVersion>9.0.10</MauiVersion>
+    <MauiVersion>10.0.60</MauiVersion>
   </PropertyGroup>
 
   <ItemGroup>
